@@ -1,6 +1,6 @@
 # 这是第一段：你想提交的内容
 def logic_a():
-    print("Feature A is perfect")
+    print("Feature C is perfect")
 
 
 
